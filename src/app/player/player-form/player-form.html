@@ -1,0 +1,18 @@
+<form [formGroup] ="playerForm">
+    <label>Nom
+        <input id="name" type="text" formControlName="firstname"  />
+    </label>
+    <label>prenom
+        <input id="name" type="text" formControlName="lastname"  />
+    </label>
+    <label>team id
+        <input type="number"  formControlName="teamid" />
+    </label>
+    <label>Position
+        <input type="text" formControlName="position" />
+    </label>
+    <label>age
+        <input type="number" formControlName="age"  />
+    </label>
+    <button [disabled]="playerForm.valid" > Valider </button>
+</form>

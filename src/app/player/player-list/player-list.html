@@ -1,0 +1,16 @@
+<h2>Player list </h2>
+
+<p>Loaded {{playersObj.length}} players </p>
+
+
+
+@if(playersObj && playersObj.length > 0){
+    @for(player of playersObj; track player.id){
+        <pl-player-card 
+            [player]="player"
+            (delete)="onPlayerDelete($event)">
+        </pl-player-card>
+    }
+}@else {
+    <p>No player available.</p>
+}

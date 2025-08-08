@@ -1,0 +1,28 @@
+{
+  "players": [
+    {
+      "id": "1",
+      "firstname": "Cristiano",
+      "lastname": "Ronaldo",
+      "teamid": 1,
+      "position": "attaquant",
+      "age": 35
+    },
+    {
+      "id": "3",
+      "firstname": "Alejandro",
+      "lastname": "Gomez",
+      "teamid": 2,
+      "position": "attaquant",
+      "age": 34
+    },
+    {
+      "id": "8",
+      "firstname": "Adrien",
+      "lastname": "Rabiot",
+      "teamid": 1,
+      "position": "milieu",
+      "age": 25
+    }
+  ]
+}
